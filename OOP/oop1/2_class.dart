@@ -15,7 +15,6 @@ class Animal {
   String? color;
 
   //constructor
-  //constructor adalah function yang digunakan untuk membuat objek
   Animal(this.name, this.weight, this.color);
 
   //behaviour method / function

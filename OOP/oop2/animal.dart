@@ -4,7 +4,7 @@ class Animal {
   double weight = 0;
   String? color;
 
-  Animal(this.name, this.age, this.weight, this.color);
+  Animal(this.name, this.color, this.weight);
 
   void eat() {
     print('$name is eating');
